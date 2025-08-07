@@ -1,0 +1,34 @@
+[tool.poetry]
+name = "quantguard"
+version = "0.1.36"
+description = "交易对账"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+click = "^8.1.7"
+dynaconf = "^3.2.6"
+pydantic = "^2.8.2"
+ccxt = "^4.4.78"
+clickhouse-driver = "^0.2.8"
+croniter = "^3.0.3"
+schedule = "^1.2.2"
+toml = "^0.10.2"
+jinja2 = "^3.1.4"
+matplotlib = "^3.9.2"
+pygments = "^2.18.0"
+pandas = "^2.2.3"
+ifaddr = "^0.2.0"
+pyrate-limiter = "^3.7.1"
+diskcache = "^5.6.3"
+confluent-kafka = "^2.11.0"
+apscheduler = "^3.11.0"
+
+[tool.poetry.scripts]
+quantguard = "quantguard.cmdline:main"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
